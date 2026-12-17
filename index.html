@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple application for managing name/value pairs.">
+    <title>Name/Value Pair Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main class="page-shell">
+    <section class="app-card" aria-labelledby="page-title">
+        <h1 id="page-title">Test</h1>
+
+        <form id="pair-form" novalidate>
+            <label for="pair-input">Name/Value Pair</label>
+            <div class="input-row">
+                <input
+                        id="pair-input"
+                        name="pair"
+                        type="text"
+                        placeholder="Name=Value"
+                        autocomplete="off"
+                        aria-describedby="form-message"
+                >
+                <button type="submit" class="button button-add">Add</button>
+            </div>
+            <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="list-area">
+            <div class="list-column">
+                <label for="pair-list">Name/Value Pair List</label>
+                <select id="pair-list" size="12" multiple aria-label="Name/value pairs">
+                    <option value="Hello=World">Hello=World</option>
+                    <option value="Happy=Coding">Happy=Coding</option>
+                </select>
+                <p class="list-hint">Select one or more items to delete.</p>
+            </div>
+
+            <div class="actions" aria-label="List actions">
+                <button type="button" id="sort-name" class="button">Sort by Name</button>
+                <button type="button" id="sort-value" class="button">Sort by Value</button>
+                <button type="button" id="delete-pairs" class="button button-delete">Delete</button>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>
